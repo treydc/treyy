@@ -78,6 +78,7 @@ body{
   -webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility;
   overflow-x:hidden;
+  overflow-x:clip;
   transition:background-color .35s ease,color .35s ease;
 }
 ::selection{background:var(--accent);color:#fff}
@@ -342,6 +343,21 @@ footer a:hover{color:var(--accent);border-color:var(--accent);transform:translat
   .contact-actions .btn{width:100%}
   .contact-details{grid-template-columns:1fr;gap:16px}
 }
+@media(max-width:1100px){
+  .hero::before{inset:-10px 0 auto auto}
+}
+@media(max-width:760px) and (min-width:641px){
+  .nav{gap:16px}
+  nav.links{gap:2px}
+  nav.links a{padding:8px 10px}
+  nav.links .optional{display:none}
+}
+@media(max-width:380px){
+  .hero-head{gap:14px}
+  .portrait{width:98px;height:98px}
+  h1{font-size:42px}
+  .role-line{font-size:22px}
+}
 @media(hover:none){
   .btn:hover,.theme-toggle:hover,.project:hover,.vid:hover .thumb,.roles-wanted li:hover,footer a:hover{transform:none}
   .vid:hover .thumb img{transform:none}
@@ -402,7 +418,7 @@ footer a:hover{color:var(--accent);border-color:var(--accent);transform:translat
         </div>
       </div>
       <p class="lede reveal d2">I build web applications <em>end to end</em> — interfaces, databases and payments — and I come from an IT support background, so I build with the person using the software in mind.</p>
-      <p class="hero-note reveal d2">Computer Science graduate of the University of Jos. Based in Abuja and open to remote or Abuja-based roles. Currently completing NYSC service in Enugu, finishing May 2027.</p>
+      <p class="hero-note reveal d2">Computer Science graduate (2025). Based in Abuja and open to remote or Abuja-based roles. Currently completing NYSC service in Enugu, finishing May 2027.</p>
       <div class="hero-actions reveal d3">
         <a class="btn" href="mailto:erutriumph@gmail.com">Email me <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn secondary" href="https://github.com/treydc" target="_blank" rel="noopener">View my GitHub</a>
@@ -412,7 +428,7 @@ footer a:hover{color:var(--accent);border-color:var(--accent);transform:translat
         <a class="text-link" href="#projects">See my projects</a>
       </div>
       <ul class="hero-facts reveal d3">
-        <li><strong>B.Sc. Computer Science</strong>University of Jos, 2025.</li>
+        <li><strong>B.Sc. Computer Science</strong>Graduated 2025.</li>
         <li><strong>Core stack</strong>Next.js, React, TypeScript, Supabase, PostgreSQL.</li>
         <li><strong>Also brings</strong>IT support, team leadership and AI video experience.</li>
       </ul>
@@ -432,7 +448,7 @@ footer a:hover{color:var(--accent);border-color:var(--accent);transform:translat
 
     <div class="journey reveal d1">
       <p>I started in <strong>IT support</strong>. As an intern at the Industrial Training Fund in 2024, my job was helping people solve everyday technology problems. That work taught me patience, structured troubleshooting, and how to explain technical things in language anyone can follow — skills I still use in every role since.</p>
-      <p>I studied <strong>Computer Science at the University of Jos</strong> and graduated in 2025. My final-year project was a cybersecurity monitoring dashboard, and it was around then that I moved from supporting software to building it. Since graduating I have built full-stack products with <strong>Next.js, React, TypeScript, Supabase, PostgreSQL and Paystack</strong> — invoicing tools, an AI assistant for clinics and salons, and an audit tool for local businesses — alongside AI video work.</p>
+      <p>I studied <strong>Computer Science at university</strong> and graduated in 2025. My final-year project was a cybersecurity monitoring dashboard, and it was around then that I moved from supporting software to building it. Since graduating I have built full-stack products with <strong>Next.js, React, TypeScript, Supabase, PostgreSQL and Paystack</strong> — invoicing tools, an AI assistant for clinics and salons, and an audit tool for local businesses — alongside AI video work.</p>
       <p>From January to July 2026 I was <strong>Team Lead for UGC and AI Influencers at KOLS3</strong>, leading a team producing content with AI tools. I am currently serving my NYSC year <strong>teaching Computer Science at Community Secondary School, Umualor, in Enugu State</strong>, finishing in May 2027, and I am based in Abuja.</p>
       <p>I am looking to join a company where I can grow as a developer inside a real team — contributing solid full-stack work, support-minded thinking, and hands-on experience with AI tools. What I have built so far, and exactly what state each project is in, is listed below without inflation.</p>
     </div>
@@ -472,7 +488,7 @@ footer a:hover{color:var(--accent);border-color:var(--accent);transform:translat
         <p class="role-dates">Jan – Jul 2024</p>
         <div>
           <h3>IT Support Intern</h3>
-          <p class="role-org">Industrial Training Fund</p>
+          <p class="role-org">Industrial Training Fund Headquarters, Jos</p>
           <ul class="role-points">
             <li>Helped staff resolve day-to-day technology problems.</li>
             <li>Built my foundation in troubleshooting and clear, patient technical support.</li>
@@ -602,7 +618,7 @@ footer a:hover{color:var(--accent);border-color:var(--accent);transform:translat
           </div>
           <div>
             <dt>Context</dt>
-            <dd>Built as my B.Sc. final-year project at the University of Jos.</dd>
+            <dd>Built as my B.Sc. final-year project.</dd>
           </div>
           <div>
             <dt>Status</dt>
@@ -717,7 +733,7 @@ footer a:hover{color:var(--accent);border-color:var(--accent);transform:translat
     <ul class="rows">
       <li class="row reveal">
         <h3>B.Sc. Computer Science</h3>
-        <p>University of Jos<span class="sub">Graduated 2025 · final-year project: cybersecurity monitoring dashboard</span></p>
+        <p>Graduated 2025<span class="sub">Final-year project: cybersecurity monitoring dashboard</span></p>
       </li>
       <li class="row reveal">
         <h3>NYSC</h3>
