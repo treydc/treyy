@@ -501,8 +501,8 @@ html{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
       </p>
     </div>
     <h1 class="reveal d1">Triumph Eru</h1>
-    <p class="role reveal d1">Full-Stack Developer <span class="dim">· IT support roots</span></p>
-    <p class="lede reveal d2">I build full-stack products, wire the payments, and <strong>ship them live</strong>. Proof below — try it yourself.</p>
+    <p class="role reveal d1">Full-Stack Developer <span class="dim">· IT support roots · professional button-pusher</span></p>
+    <p class="lede reveal d2">I build full-stack products, wire the payments, and <strong>ship them live</strong> — then I teach the interface a few new tricks. Proof below. Go ahead, poke it.</p>
     <div class="hero-actions reveal d3">
       <a class="btn" href="#" data-mail>Email me <span class="arr" aria-hidden="true">→</span></a>
       <a class="btn outline" href="#" data-wa rel="noopener">WhatsApp</a>
@@ -519,6 +519,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
       <li><strong>B.Sc. Computer Science</strong><span>Graduated 2025.</span></li>
       <li><strong>What I ship</strong><span>Full-stack products with auth, databases, payments and AI built in.</span></li>
       <li><strong>How I think</strong><span>Started in IT support — I build for the person actually using it.</span></li>
+      <li><strong>Off the clock</strong><span>AI videos, stories, and turning random ideas into things people can click.</span></li>
     </ul>
     <p class="kbd-hint reveal">press <kbd>Space</kbd> shortcuts · <kbd>/</kbd> command palette · <kbd>T</kbd> dark · <kbd>W</kbd> WhatsApp</p>
 
@@ -665,7 +666,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
     <div class="reveal">
       <h2><span class="sec-idx" aria-hidden="true">03</span>Journey</h2>
     </div>
-    <p class="journey-lead reveal">I started by fixing people’s technology problems. Now I build the software — with the person using it in mind.</p>
+    <p class="journey-lead reveal">I started by fixing people’s technology problems. Now I build the software — still with the person using it in mind, just with better buttons.</p>
     <div class="journey-body reveal d1">
       <p>I started in <strong>IT support</strong>. As an intern at the Industrial Training Fund in 2024, my job was helping people solve everyday technology problems. That taught me patience, structured troubleshooting, and how to explain technical things in language anyone can follow.</p>
       <p>I studied <strong>Computer Science</strong> and graduated in 2025. Around then I moved from supporting software to building it — full-stack products with <strong>Next.js, TypeScript, Supabase, PostgreSQL and Paystack</strong>.</p>
@@ -788,7 +789,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
 
   <section id="contact">
     <div class="reveal">
-      <p class="contact-big">I’m looking for a team to grow with. Hiring for any of these? Let’s talk.</p>
+      <p class="contact-big">I bring full-stack proof, support-brain, and enough curiosity to keep a team interesting. Hiring for any of these? Let’s talk.</p>
       <p class="roles"><b>Junior / mid-level full-stack developer</b> · <b>Software developer</b> · <b>IT support</b> · <b>AI video / content roles</b></p>
       <p class="avail-note">Open to full-time and contract roles, remote or in Abuja.</p>
       <div class="contact-actions">
@@ -803,7 +804,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Triumph Eru · Abuja, Nigeria <span id="footClock"></span> · hand-coded, no template</span>
+    <span>© 2027 Triumph Eru · Abuja, Nigeria <span id="footClock"></span> · hand-coded, no template, a little mischief</span>
     <a href="#top">Back to top <span class="mono" id="scrollPct"></span> <span class="arr" aria-hidden="true">↑</span></a>
   </div>
 </footer>
@@ -1144,7 +1145,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
 
   /* Tap the small pic */
   var whoPic=document.getElementById('whoPic'),picTaps=0;
-  var picLines=['Small pic. Big proof.','That is me — Abuja based, shipping live.','Opening WhatsApp…'];
+  var picLines=['Small pic. Big proof.','Yes, I am fun in real life too.','One more tap and we are talking…'];
   if(whoPic)whoPic.addEventListener('click',function(){
     tap(10);
     whoPic.classList.remove('spin');void whoPic.offsetWidth;whoPic.classList.add('spin');
@@ -1215,7 +1216,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
   var termForm=document.getElementById('termForm'),termInput=document.getElementById('termInput'),
       termOut=document.getElementById('termOut'),termBox=document.getElementById('term');
   var history=[],histIdx=-1;
-  var COMMANDS=['help','whoami','stack','projects','demo','hire','contact','whatsapp','email','github','dark','light','time','clear','sudo hire triumph','open kudiflow','open boreholeng'];
+  var COMMANDS=['help','whoami','stack','projects','demo','hire','contact','whatsapp','email','github','dark','light','time','clear','sudo hire triumph','open kudiflow','open boreholeng','vibe','joke','coffee'];
   function termPrint(text,cls){
     if(!termOut)return;
     var p=document.createElement('p');
@@ -1245,7 +1246,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
     if(!cmd)return;
     termEcho(raw.trim());
     if(cmd==='help'){
-      termPrint('commands: whoami · stack · projects · demo · hire · whatsapp · email · github · dark · time · clear');
+      termPrint('commands: whoami · stack · projects · demo · hire · vibe · joke · whatsapp · email · github · dark · time · clear');
       termPrint('try: sudo hire triumph','ok');
     }
     else if(cmd==='whoami')termPrint('triumph-eru — full-stack developer, Abuja NG. Small pic, big proof.');
@@ -1270,6 +1271,9 @@ html{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
     else if(cmd==='open boreholeng'){termPrint('boreholeng.com','ok');window.open('https://boreholeng.com','_blank','noopener');}
     else if(cmd.indexOf('echo ')===0)termPrint(raw.trim().slice(5));
     else if(cmd==='clear'){if(termOut)termOut.innerHTML='';termPrint('cleared — type help');}
+    else if(cmd==='vibe')termPrint('serious about shipping, not about being boring.','ok');
+    else if(cmd==='joke')termPrint('I told my database a joke. It had no relations.');
+    else if(cmd==='coffee')termPrint('coffee.exe not found — shipping anyway.');
     else if(cmd==='exit'||cmd==='quit')termPrint('nice try. The proof is below ↓');
     else termPrint('command not found: '+cmd+' — try help');
     if(termBody)termBody.scrollTop=termBody.scrollHeight;
